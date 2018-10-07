@@ -1,4 +1,4 @@
-Complete [Guide: Start](https://github.com/astrohr/dagor_tca/wiki/Checklist:-Start) first!
+Complete [Guide: Start](https://github.com/astrohr/dagor_tca/wiki/Guide:-Start) first!
 
 ## 1. Turn on the operator PC
 
