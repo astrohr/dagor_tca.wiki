@@ -1,4 +1,4 @@
-Follow this checklist before moving the telescope or the dome.
+Follow this guide before moving the telescope or the dome.
 
 
 ## 1. Dome
