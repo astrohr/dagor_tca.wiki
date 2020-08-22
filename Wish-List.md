@@ -4,6 +4,10 @@
       * ~server: https://timemachinescorp.com/product/ptp-network-time-server-tm2000a/~
       * ~rack mount bracket: https://timemachinescorp.com/product/double-rack-mount-for-time-servers/~
 
+ - [ ] ~15+ U server rack~
+      * in progress...
+
+
 ### Backup
 
  - [ ] USB extender x 2
