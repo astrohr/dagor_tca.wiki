@@ -1,10 +1,8 @@
-### Osnovno
+### Basics
 
- - [x] TimeMachine GPS NTP server
-      * server: https://timemachinescorp.com/product/ptp-network-time-server-tm2000a/
-      * možda nam je dovoljna i jeftinija verzija: https://timemachinescorp.com/product/gps-time-server-tm1000a/
-      * rack mount bracket: https://timemachinescorp.com/product/double-rack-mount-for-time-servers/
-        * barcket s dva otvora možemo bolje iskoristiti i za nešto drugo)
+ - [x] ~TimeMachine GPS NTP server~
+      * ~server: https://timemachinescorp.com/product/ptp-network-time-server-tm2000a/~
+      * ~rack mount bracket: https://timemachinescorp.com/product/double-rack-mount-for-time-servers/~
 
 ### Backup
 
