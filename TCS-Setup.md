@@ -52,11 +52,15 @@ eval "$(pyenv init -)"
 eval "$(pyenv virtualenv-init -)"
 EOF
 ```
-Install latest Python version (3.8.5 at the time or writing).
 
 Logout, login.
 
-Requirements (see https://github.com/pyenv/pyenv/wiki/Common-build-problems for latest)
+
+5. ### Install latest Python version 
+
+Version 3.8.5 at the time or writing
+
+Install requirements for Python (see https://github.com/pyenv/pyenv/wiki/Common-build-problems for latest)
 
 ```
 sudo apt-get install -y build-essential libssl-dev zlib1g-dev libbz2-dev \
@@ -67,18 +71,36 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
 List available versions:
 `pyenv install -l | grep 3\.8`
 
-Install:
+Install Python:
 
 `pyenv install 3.8.5`
 
 TODO, we are actually still using 2.7 :blush:
 
+6. ### Clone the code
+
+Clone the repo
+
+`git clone https://github.com/astrohr/dagor_tca`
+
+**TODO** there is a bunch of other stuff in this repo, need to split it up, see [Issue #114](https://github.com/astrohr/dagor_tca/issues/114)
+
+7. ### Create virtual env
+
+```
+cd dagor_tca 
+pyenv virtualenv 3.8.5 tca
+pyenv local tca
+```
+
+8. ### Install project dependencies
+
+```
+sudo apt install libgeos-dev
+pip install -r requirements.txt
+```
+
 
 TODO:
-* Create the virtualenv
 * Run API as a service
 * Run positioning loop as a service
-
-
-
-
