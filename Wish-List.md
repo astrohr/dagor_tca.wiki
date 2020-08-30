@@ -22,7 +22,10 @@
 
  - [ ] 1U server with front IO
       * https://mitxpc.com/products/rs-jnf9n2930-fio?variant=6825096282166
+        * 4 GB
+        * Win 10 Pro
       * for IK220 card: https://www.heidenhain.com/en_US/products/subsequent-electronics/evaluation-electronics/ik-220/
+
 
  - [ ] Raspberry Pi 3B+ x 3
       * https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/
