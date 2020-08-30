@@ -21,8 +21,10 @@
         * mind the card dimensions: 190 mm x 100 mm
 
  - [ ] 1U server with front IO
-      * https://mitxpc.com/products/rs-jnf9n2930-fio?variant=6825096282166
-      * https://www.broadberry.co.uk/intel-atom-rackmount-servers/cyberserve-atom-104f
+      * https://mitxpc.com/products/rs-jnf9n2930-fio?variant=6825096282166, OR
+      * https://www.broadberry.co.uk/intel-atom-rackmount-servers/cyberserve-atom-104f, OR
+      * custom build in a "front io" case with power at back:   
+        https://www.servercase.co.uk/shop/server-cases/rackmount/1u-chassis/in-win-iw-rf100---1u-short-depth-server-chassis---365mm-depth-includes-power-supply-iw-rf100/ 
       * Specs:
         * 4 GB
         * Win 10 Pro
