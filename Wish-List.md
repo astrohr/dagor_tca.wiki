@@ -15,10 +15,14 @@
         * shold be "LEX" variant ("L" = Local power supply)
  
 
- - [ ] Mini PC with PCI slot
-      * https://www.stealth.com/littlepcs/expansion-slot-mini-pcs/lpc-480pcig4-powerful-mini-pc-with-pci-slot-expansion/
+ - [ ] ~Mini PC with PCI slot~
+      * ~https://www.stealth.com/littlepcs/expansion-slot-mini-pcs/lpc-480pcig4-powerful-mini-pc-with-pci-slot-expansion/~
       * for IK220 card: https://www.heidenhain.com/en_US/products/subsequent-electronics/evaluation-electronics/ik-220/
         * mind the card dimensions: 190 mm x 100 mm
+
+ - [ ] 1U server with front IO
+      * https://mitxpc.com/products/rs-jnf9n2930-fio?variant=6825096282166
+      * for IK220 card: https://www.heidenhain.com/en_US/products/subsequent-electronics/evaluation-electronics/ik-220/
 
  - [ ] Raspberry Pi 3B+ x 3
       * https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/
