@@ -100,6 +100,47 @@ sudo apt install libgeos-dev
 pip install -r requirements.txt
 ```
 
+9. ### Set up dagor user
+
+```
+sudo useradd dagor
+
+sudo su dagor
+
+cd /home/dagor
+
+curl https://pyenv.run | bash
+
+cat <<'EOF' >> ~/.bashrc
+
+export PATH="$HOME/.pyenv/bin:$PATH"
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+EOF
+
+exit
+
+# as pi again
+
+cd /home/dagor/.pyenv/versions/
+sudo ls -s /home/pi/.pyenv/versions/tca
+
+sudo su dagor
+pynev local tca
+exit
+
+```
+
+
+Copy files from existing server:
+ * `/etc/ssh/ssh_host_dsa_key`
+ * `/etc/ssh/ssh_host_dsa_key.pub`
+ * `/etc/ssh/ssh_host_rsa_key`
+ * `/etc/ssh/ssh_host_rsa_key.pub`
+ * `/home/dagor/.ssh/authorized_keys`
+
+
+
 
 TODO:
 * Run API as a service
