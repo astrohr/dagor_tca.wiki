@@ -104,6 +104,7 @@ pip install -r requirements.txt
 
 ```
 sudo useradd dagor
+sudo usermod -a -G dialout dagor
 
 sudo su dagor
 
@@ -139,7 +140,7 @@ Copy files from existing server:
  * `/etc/ssh/ssh_host_rsa_key.pub`
  * `/home/dagor/.ssh/authorized_keys`
 
-
+> This is optional, to prevent ssh warnings about different server hashes.
 
 
 TODO:
