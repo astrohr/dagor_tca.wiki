@@ -43,6 +43,9 @@
 
  ### Misc
 
+ - [ ] Raspberry Pi 1U panel mount
+      * https://www.myelectronics.nl/us/raspberry-pi-19-inch-rack-mount-1u-for-1-4-raspi.html
+
  - [ ] Rack panel & cable support
       * https://www.pennelcomonline.com/en/Penn-Elcom-1U-Rack-Panel-Steel-Formed-Black-R12681UK/m-6339.aspx
       * https://www.pennelcomonline.com/en/Penn-Elcom-1U-Adjustable-Cable-Support-Rack-Bar---Inc-100-Pack-Cable-Ties-R13201UK/m-5868.aspx         
