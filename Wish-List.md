@@ -7,7 +7,7 @@
 ### Backup / Redundancy
 
  - [ ] USB extender x 2
-      * https://www.icronshop.com/icron-brand/icron-ranger-2212#/psu-eu
+      * https://www.icronshop.com/icron-brand/icron-ranger-2312#/psu-eu
         * shold be "LEX" variant ("L" = Local power supply)
  
  - [ ] 1U server with front IO
