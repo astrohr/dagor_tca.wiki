@@ -1,3 +1,6 @@
+ - [ ] Pi Powerblock:
+      * 3 x https://thepihut.com/products/powerblock-raspberry-pi-power-switch?variant=20063155847230
+
 
  - [ ] Rack power strip
       * https://www.senetic.hr/product/713986
