@@ -13,13 +13,13 @@
  
 
  - [ ] IK220 server:
-      - [ ] Case: 
+      - [ ] Case
           * https://www.servercase.co.uk/shop/server-cases/rackmount/1u-chassis/supermicro-superchassis-513f-350-black-cse-513f-350b/#
-      - [ ] Motherboard: 
+      - [ ] Motherboard
           * https://www.mini-itx.com/~J3455N-D3H
-      - [ ] RAM:
+      - [ ] RAM
           * 2 x https://www.mini-itx.com/~2GB-DDR3L-1600-SODIMM
-      - [ ] SSD:
+      - [ ] SSD
           * https://www.hgshop.hr/ssd-disk-120-gb-kingston-a400-2-5-sata-iii/proizvod/221777
 
 
