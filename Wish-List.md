@@ -19,7 +19,7 @@
           * https://www.mini-itx.com/~J3455N-D3H
       - [ ] RAM:
           * 2 x https://www.mini-itx.com/~2GB-DDR3L-1600-SODIMM
-      - [ ] SSD:
+      - [ ] SSD:
           * https://www.hgshop.hr/ssd-disk-120-gb-kingston-a400-2-5-sata-iii/proizvod/221777
 
 
