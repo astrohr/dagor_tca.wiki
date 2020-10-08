@@ -1,10 +1,10 @@
 
- - [ ] Raspberry Pi 1U panel mount
-      * https://www.myelectronics.nl/us/raspberry-pi-19-inch-rack-mount-1u-for-1-4-raspi.html
-
-
  - [ ] Rack power strip
       * https://www.senetic.hr/product/713986
+
+
+ - [ ] Raspberry Pi 1U panel mount
+      * https://www.myelectronics.nl/us/raspberry-pi-19-inch-rack-mount-1u-for-1-4-raspi.html
 
 
  - [ ] USB extender x 2
