@@ -23,7 +23,6 @@
         * 4 GB RAM
         * Win 10 Pro
         * 64 GB SSD
-      * for IK220 card: https://www.heidenhain.com/en_US/products/subsequent-electronics/evaluation-electronics/ik-220/
 
 
  - [ ] Raspberry Pi 3B+ x 3
