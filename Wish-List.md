@@ -1,35 +1,29 @@
-### Basics
+### Cosmetics
 
- - [x] ~TimeMachine GPS NTP server~
-      * ~server: https://timemachinescorp.com/product/ptp-network-time-server-tm2000a/~
-      * ~rack mount bracket: https://timemachinescorp.com/product/double-rack-mount-for-time-servers/~
-
- - [ ] ~15+ U server rack~
-      * in progress...
+ - [ ] Raspberry Pi 1U panel mount
+      * https://www.myelectronics.nl/us/raspberry-pi-19-inch-rack-mount-1u-for-1-4-raspi.html
 
 
-### Backup
+### Backup / Redundancy
 
  - [ ] USB extender x 2
       * https://www.icronshop.com/icron-brand/icron-ranger-2212#/psu-eu
         * shold be "LEX" variant ("L" = Local power supply)
  
-
- - [ ] ~Mini PC with PCI slot~
-      * ~https://www.stealth.com/littlepcs/expansion-slot-mini-pcs/lpc-480pcig4-powerful-mini-pc-with-pci-slot-expansion/~
-      * for IK220 card: https://www.heidenhain.com/en_US/products/subsequent-electronics/evaluation-electronics/ik-220/
-        * mind the card dimensions: 190 mm x 100 mm
-
  - [ ] 1U server with front IO
-      * https://mitxpc.com/products/rs-jnf9n2930-fio?variant=6825096282166, OR
-      * https://www.broadberry.co.uk/intel-atom-rackmount-servers/cyberserve-atom-104f, OR
-      * custom build in a "front io" case with power at back:   
-        https://www.servercase.co.uk/shop/server-cases/rackmount/1u-chassis/in-win-iw-rf100---1u-short-depth-server-chassis---365mm-depth-includes-power-supply-iw-rf100/ 
+      * Case: https://www.servercase.co.uk/shop/server-cases/rackmount/1u-chassis/supermicro-superchassis-513f-350-black-cse-513f-350b/#
+      * Motherboard: https://www.mini-itx.com/~J3455N-D3H
+      * RAM: 2 x https://www.mini-itx.com/~2GB-DDR3L-1600-SODIMM
+      * SSD: SATA 64GB, lokalno
       * Specs:
-        * 4 GB
+        * 1U
+        * Front IO
+           - power supply fan blows backwards, ideally
+        * 1 full-profile PCI slot (not PCI-express!)
+        * 4 GB RAM
         * Win 10 Pro
+        * 64 GB SSD
       * for IK220 card: https://www.heidenhain.com/en_US/products/subsequent-electronics/evaluation-electronics/ik-220/
-        * with PCI to PCIe adapter
 
 
  - [ ] Raspberry Pi 3B+ x 3
@@ -41,10 +35,8 @@
  - [ ] 24V power supply
       * https://uk.rs-online.com/web/p/din-rail-power-supplies/1368319/
 
- ### Misc
 
- - [ ] Raspberry Pi 1U panel mount
-      * https://www.myelectronics.nl/us/raspberry-pi-19-inch-rack-mount-1u-for-1-4-raspi.html
+ ### Misc
 
  - [ ] Rack panel & cable support
       * https://www.pennelcomonline.com/en/Penn-Elcom-1U-Rack-Panel-Steel-Formed-Black-R12681UK/m-6339.aspx
@@ -58,5 +50,7 @@
       * https://store.arduino.cc/arduino-nano
       * (some clones have identical serial numbers which causes problems)
 
- - [ ] Ethernet sockets, threaded for panel mount, x 15
+ - [ ] Ethernet sockets, threaded for panel mount, x 8
       * https://hr.mouser.com/ProductDetail/HARTING/09454521560?qs=ldWZkCr882B3arH02AO0vA%3D%3D
+
+
