@@ -1,5 +1,13 @@
- - [ ] Pi Powerblock:
+ - [ ] Pi Powerblock
       * 3 x https://thepihut.com/products/powerblock-raspberry-pi-power-switch?variant=20063155847230
+
+
+ - [ ] SD card
+      * 3 x https://www.hgshop.hr/memorijska-kartica-kingston-128-gb-microsdhc-endurance-flash-memory-card-class-10/proizvod/246719
+
+
+ - [ ] USB C power supply
+      * 3 x https://www.chipoteka.hr/artikl/146346/raspberry-napajanjeoriginal-30a-bijelo-za-rpi-4-usb-c-9150027417
 
 
  - [ ] Rack power strip
