@@ -6,7 +6,7 @@
       * 3 x https://www.hgshop.hr/memorijska-kartica-kingston-128-gb-microsdhc-endurance-flash-memory-card-class-10/proizvod/246719
 
 
- - [ ] USB C power supply
+ - [ ] USB C power supply
       * 3 x https://www.chipoteka.hr/artikl/146346/raspberry-napajanjeoriginal-30a-bijelo-za-rpi-4-usb-c-9150027417
 
 
