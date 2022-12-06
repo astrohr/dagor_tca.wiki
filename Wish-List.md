@@ -27,6 +27,10 @@
 
 
  - [ ] IK220 server:
+
+      * mini-ITX server s PCI (32bit, "5V", "legacy") slot-om za upogoniti IK220 karticu kao backup, u 1U kućištu.
+      * linkovi su stari...
+
       - [ ] Case
           * https://www.servercase.co.uk/shop/server-cases/rackmount/1u-chassis/supermicro-superchassis-513f-350-black-cse-513f-350b/#
       - [ ] Motherboard
