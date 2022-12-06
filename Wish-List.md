@@ -2,26 +2,29 @@
       * 3 x https://thepihut.com/products/powerblock-raspberry-pi-power-switch?variant=20063155847230
 
 
+ - [ ] USB extender x 2
+      * https://www.icronshop.com/icron-brand/icron-ranger-2312#/psu-eu
+        * should be "LEX" variant ("L" = Local power supply)
+ 
  - [ ] SD card
       * 3 x https://www.hgshop.hr/memorijska-kartica-kingston-128-gb-microsdhc-endurance-flash-memory-card-class-10/proizvod/246719
 
 
- - [ ] USB C power supply
-      * 3 x https://www.chipoteka.hr/artikl/146346/raspberry-napajanjeoriginal-30a-bijelo-za-rpi-4-usb-c-9150027417
-
-
- - [ ] Rack power strip
-      * https://www.senetic.hr/product/713986
+ - [ ] Arduino Nano, original, x 4
+      * https://store.arduino.cc/arduino-nano
 
 
  - [ ] Raspberry Pi 1U panel mount
       * https://www.myelectronics.nl/us/raspberry-pi-19-inch-rack-mount-1u-for-1-4-raspi.html
 
 
- - [ ] USB extender x 2
-      * https://www.icronshop.com/icron-brand/icron-ranger-2312#/psu-eu
-        * shold be "LEX" variant ("L" = Local power supply)
- 
+ - [ ] USB C power supply
+      * 2 x https://www.chipoteka.hr/artikl/146346/raspberry-napajanjeoriginal-30a-bijelo-za-rpi-4-usb-c-9150027417
+
+
+ - [x] Rack power strip
+      * https://www.senetic.hr/product/713986
+
 
  - [ ] IK220 server:
       - [ ] Case
@@ -46,16 +49,10 @@
       * https://uk.rs-online.com/web/p/din-rail-power-supplies/1368319/
 
 
- - [ ] Rack panel & cable support
+ - [ ] Rack panels & cable management
       * 8 x https://www.pennelcomonline.com/en/Penn-Elcom-1U-Rack-Panel-Steel-Formed-Black-R12681UK/m-6339.aspx
       * 4 x https://www.pennelcomonline.com/en/Penn-Elcom-1U-Adjustable-Cable-Support-Rack-Bar---Inc-100-Pack-Cable-Ties-R13201UK/m-5868.aspx         
       * 2 x https://www.pennelcomonline.com/en/Penn-Elcom-1U-Rack-Shelf-Vented-272mm1071-Deep-R11941UVK/m-6447.aspx
-
- - [ ] Arduino Nano, original, x 4
-      * https://store.arduino.cc/arduino-nano
-
-
- - [ ] Ethernet sockets, threaded for panel mount, x 8
-      * https://hr.mouser.com/ProductDetail/HARTING/09454521560?qs=ldWZkCr882B3arH02AO0vA%3D%3D
+      * 8 x https://hr.mouser.com/ProductDetail/HARTING/09454521560?qs=ldWZkCr882B3arH02AO0vA%3D%3D
 
 
